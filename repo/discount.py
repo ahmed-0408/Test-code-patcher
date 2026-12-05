@@ -1,6 +1,6 @@
 def calculate_discount(price: float, customer_type: str) -> float:
     """
-    Calculate the final price after applying a customer discount.
+    Calculate the final price after applying a customer discount ahm.
     """
     if customer_type == "silver" and price >= 100:
         return price * 0.90
